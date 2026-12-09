@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descargar TodoClick — Tu Tienda Multirrubro en Bolivia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playball&family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --azul: #0033AA;
+      --azul-oscuro: #002277;
+      --naranja: #FF7711;
+      --naranja-hover: #E56300;
+      --fondo: #F4F7FC;
+      --texto: #1E293B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--azul) 0%, var(--azul-oscuro) 100%);
+      color: #fff;
+      text-align: center;
+      padding: 48px 20px 64px;
+      border-bottom-left-radius: 32px;
+      border-bottom-right-radius: 32px;
+    }
+    .logo {
+      font-size: 2.5rem;
+      font-weight: 900;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+    }
+    .logo span {
+      font-family: 'Playball', cursive;
+      color: var(--naranja);
+      font-size: 2.9rem;
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      max-width: 600px;
+      margin: 0 auto 12px;
+    }
+    .hero p {
+      font-size: 0.98rem;
+      opacity: 0.9;
+      max-width: 540px;
+      margin: 0 auto 28px;
+    }
+    .btn-descarga {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--naranja);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 16px 32px;
+      border-radius: 50px;
+      box-shadow: 0 10px 25px rgba(255, 119, 17, 0.45);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn-descarga:hover {
+      background: var(--naranja-hover);
+      transform: translateY(-2px);
+    }
+    .meta-apk {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      opacity: 0.8;
+    }
+    .contenedor {
+      max-width: 820px;
+      margin: -34px auto 40px;
+      padding: 0 18px;
+    }
+    .tarjeta {
+      background: #fff;
+      border-radius: 20px;
+      padding: 26px 22px;
+      box-shadow: 0 8px 24px rgba(0, 51, 170, 0.07);
+      margin-bottom: 22px;
+    }
+    .tarjeta h2 {
+      color: var(--azul);
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+      text-align: center;
+    }
+    .pasos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .paso {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 16px;
+      text-align: center;
+    }
+    .num {
+      width: 34px;
+      height: 34px;
+      line-height: 34px;
+      background: var(--azul);
+      color: #fff;
+      font-weight: 700;
+      border-radius: 50%;
+      margin: 0 auto 10px;
+    }
+    .paso h3 { font-size: 0.98rem; margin-bottom: 6px; color: var(--azul); }
+    .paso p { font-size: 0.86rem; color: #475569; }
+    .qr-box {
+      text-align: center;
+    }
+    .qr-box img {
+      margin-top: 10px;
+      border: 6px solid #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    }
+    footer {
+      text-align: center;
+      font-size: 0.84rem;
+      color: #64748B;
+      padding: 10px 20px 32px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="badge">App Oficial Android • Bolivia</div>
+    <div class="logo">Todo<span>Click</span></div>
+    <h1>Compra fácil, rápido y seguro desde tu celular</h1>
+    <p>Ropa y moda, artículos para el hogar, accesorios y mucho más con pago por QR bancario o Contra Entrega.</p>
+
+    <!-- REEMPLAZA ESTA URL EN EL PASO 4 POR EL ENLACE DE TU RELEASE DE GITHUB -->
+    <a id="linkApk" class="btn-descarga" href="AQUI_VA_TU_LINK_DE_GITHUB_RELEASES" download>
+      ⬇ Descargar App Android (APK)
+    </a>
+    <div class="meta-apk">Versión 1.0 • Android 7.0 o superior • 100% Gratuita</div>
+  </header>
+
+  <main class="contenedor">
+    <section class="tarjeta">
+      <h2>¿Cómo instalar TodoClick en 3 pasos?</h2>
+      <div class="pasos">
+        <div class="paso">
+          <div class="num">1</div>
+          <h3>Descarga el archivo</h3>
+          <p>Presiona el botón naranja <strong>Descargar App Android</strong> y espera unos segundos a que baje <code>TodoClick.apk</code>.</p>
+        </div>
+        <div class="paso">
+          <div class="num">2</div>
+          <h3>Permite la instalación</h3>
+          <p>Abre el archivo descargado. Si Android pregunta, toca en <strong>Configuración → Permitir</strong> o <strong>Instalar de todas formas</strong>.</p>
+        </div>
+        <div class="paso">
+          <div class="num">3</div>
+          <h3>¡Listo para comprar!</h3>
+          <p>Abre el ícono de <strong>TodoClick</strong> en tu pantalla, elige tu producto, talla y color y haz tu pedido.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tarjeta qr-box">
+      <h2>¿Estás viendo esto desde una computadora?</h2>
+      <p style="font-size: 0.9rem; color: #475569;">Escanea este código QR con la cámara de tu celular para abrir esta página y descargar la app al instante:</p>
+      <img id="qrPagina" width="180" height="180" alt="Código QR descarga TodoClick" />
+    </section>
+  </main>
+
+  <footer>
+    © 2026 TodoClick Bolivia — Comercio Electrónico Multirrubro
+  </footer>
+
+  <script>
+    // Genera automáticamente el QR de la dirección actual de la página
+    const urlActual = encodeURIComponent(window.location.href);
+    document.getElementById('qrPagina').src =
+      `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${urlActual}`;
+  </script>
+</body>
+</html>
